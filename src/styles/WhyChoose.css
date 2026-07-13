@@ -1,0 +1,66 @@
+.why {
+  padding: 90px 8%;
+  background: #fffaf6;
+  text-align: center;
+}
+
+.why h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 48px;
+  color: #4e1114;
+  margin-bottom: 12px;
+}
+
+.why > p {
+  color: #777;
+  font-size: 18px;
+  margin-bottom: 60px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.why-card {
+  background: white;
+  padding: 40px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+}
+
+.why-card svg {
+  color: #7a1e2c;
+  margin-bottom: 20px;
+}
+
+.why-card h3 {
+  font-family: "Cormorant Garamond", serif;
+  color: #4e1114;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.why-card p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+@media (max-width: 1024px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

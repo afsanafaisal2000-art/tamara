@@ -1,0 +1,129 @@
+.header{
+
+height:90px;
+background:#4E1114;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 55px;
+color:#F8E7CE;
+
+}
+
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+
+.lotus{
+
+font-size:35px;
+color:#E8CFA8;
+
+}
+
+
+.logo h1{
+
+font-family:"Cormorant Garamond",serif;
+font-size:34px;
+font-weight:500;
+letter-spacing:5px;
+line-height:1;
+
+}
+
+
+.logo span{
+
+font-family:"Poppins",sans-serif;
+font-size:12px;
+letter-spacing:7px;
+display:block;
+text-align:center;
+
+}
+
+
+
+.nav{
+
+display:flex;
+gap:38px;
+
+}
+
+
+.nav a{
+
+color:#F8E7CE;
+font-size:14px;
+letter-spacing:1.5px;
+font-weight:400;
+position:relative;
+
+}
+
+
+.nav a::after{
+
+content:"";
+position:absolute;
+width:0;
+height:1px;
+background:#F8E7CE;
+bottom:-8px;
+left:0;
+transition:.3s;
+
+}
+
+
+.nav a:hover::after{
+
+width:100%;
+
+}
+
+
+
+.icons{
+
+display:flex;
+gap:25px;
+
+}
+
+
+.icons svg{
+
+width:27px;
+height:27px;
+stroke-width:1.5;
+cursor:pointer;
+
+}
+@media (max-width: 768px) {
+
+.header {
+  padding: 15px 20px;
+}
+
+.logo {
+  font-size: 28px;
+}
+
+.nav {
+  display: none;
+}
+
+.header-icons {
+  gap: 15px;
+}
+
+}
